@@ -1,0 +1,23 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    font-family: Arial;
+    background: #f4f6f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+input, textarea, select {
+    margin: 10px;
+    padding: 8px;
+    width: 200px;
+}
+.container {
+    width: 350px;
+    padding: 25px;
+    background: white;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.15);
+    border-radius: 12px;
+}
